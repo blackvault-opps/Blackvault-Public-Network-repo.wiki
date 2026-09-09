@@ -1,6 +1,0 @@
-- BlackVault Public Network OverView
-- VaultCoin ERC-20 Token Current State
-- SafeVault Asset: Planning, Public Reports
-- The BlackVault Networks Weekly Progress Report
-- [View Vault Coin ERC-20 Token's Repository](https://github.com/blackvault-opps/Vault-Coin-VLT-project)
-- [View SafeVault Repository](https://raw.githubusercontent.com/blackvault-opps/SafeVault_deploy-repo/main/docs/assets/safevault-technical-architecture.svg)
