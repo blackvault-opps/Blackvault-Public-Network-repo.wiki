@@ -1,3 +1,4 @@
+_Sidebar
 
 - [Vault-Coin-VLT: Public Repository](https://github.com/blackvault-opps/Vault-Coin-VLT-project/tree/main)
 - [Vault Coin ERC-20 Token Publication](https://github.com/blackvault-opps/Vault-Coin-VLT-project)
