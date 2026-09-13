@@ -1,0 +1,18 @@
+Included Project Files:
+
+<pre><code>README.md</code></pre>
+<pre><code>.env.example</code></pre>
+<pre><code>.openai/hosting.json</code></pre>
+<pre><code>dist/index.html</code></pre>
+<pre><code>dist/app.js</code></pre>
+<pre><code>dist/styles.css</code></pre>
+<pre><code>dist/config.js</code></pre>
+<pre><code>Brand/token SVG placeholders</code></pre>
+<pre><code>Dashboard route files</code></pre>
+<pre><code>Documentation folder:</code></pre>
+<pre><code>ARCHITECTURE.md</code></pre>
+<pre><code>WALLET_CONNECTION.md</code></pre>
+<pre><code>TOKEN_CONFIGURATION.md</code></pre>
+<pre><code>CONTENT_MODEL.md</code></pre>
+<pre><code>DEPLOYMENT_GUIDE.md</code></pre>
+<pre><code>tools/validate-site.mjs</code></pre>
